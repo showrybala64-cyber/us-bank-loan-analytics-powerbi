@@ -7,7 +7,7 @@
 [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/reportEmbed?reportId=6c3954d3-ce15-48f1-b903-2f0a7b499dfa&autoAuth=true&ctid=44d1289c-73eb-47ef-8f06-ed782f44c700)
 ![DAX](https://img.shields.io/badge/DAX-Measures-blue?style=for-the-badge)
 ![Power Query](https://img.shields.io/badge/Power%20Query-ETL-217346?style=for-the-badge)
-![Domain](https://img.shields.io/badge/Domain-Banking%20%26%20Finance-orange?style=for-the-badge)
+![Domain](https://img.shields.io/badge/Domain-Banking-orange?style=for-the-badge)
 
 🔗 **[Open the report in Power BI](https://app.powerbi.com/reportEmbed?reportId=6c3954d3-ce15-48f1-b903-2f0a7b499dfa&autoAuth=true&ctid=44d1289c-73eb-47ef-8f06-ed782f44c700)** (sign-in with access required)
 
