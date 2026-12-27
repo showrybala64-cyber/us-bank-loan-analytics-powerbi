@@ -24,7 +24,7 @@ An interactive two-page Power BI report that tracks the health of a U.S. loan po
 ## What I built
 - Cleaned and loaded the Excel data using Power Query, including checks for duplicate IDs and null values
 - Data quality: all 38,576 loan IDs are unique; the source file's `EMP_TITLE` column has 1,438 blank values, and it is not used in the dashboard
-- Added a conditional column, `Good_vs_Bad_Loan`, from loan status
+- Added a conditional column, `Good_Vs_Bad_Loan`, from loan status
 - Wrote DAX measures for total applications, funded amount, amount received, average interest rate, average DTI, and good and bad loan percentages
 - **Summary page:** KPI cards, good vs bad loan donuts, and comparisons by loan status
 - **Overview page:** monthly trend, state map, and breakdowns by term, home ownership and purpose
@@ -50,7 +50,7 @@ An interactive two-page Power BI report that tracks the health of a U.S. loan po
 - California has the most applications (6,894), followed by New York (3,701) and Florida (2,773).
 
 ## How to open
-Download `Bank Loan Analytics Dashboard.pbix` and open it in Power BI Desktop.
+Download `Finance Analytics Dashboard.pbix` and open it in Power BI Desktop.
 
 ## Acknowledgment
 Built as a learning project
