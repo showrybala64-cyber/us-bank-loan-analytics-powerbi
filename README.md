@@ -1,4 +1,4 @@
-# Bank Loan Analytics Dashboard (Power BI)
+# U.S. Bank Loan Analytics Dashboard (Power BI)
 
 An interactive two-page Power BI report that tracks the health of a U.S. loan portfolio: how much was lent, how much has come back, and which loans are turning bad.
 
@@ -53,4 +53,4 @@ An interactive two-page Power BI report that tracks the health of a U.S. loan po
 Download `Bank Loan Analytics Dashboard.pbix` and open it in Power BI Desktop.
 
 ## Acknowledgment
-Built as a guided learning project following a YouTube tutorial.
+Built as a learning project
